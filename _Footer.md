@@ -1,2 +1,2 @@
 ***
-[Home](https://github.com/indiealexh/embla/wiki) | 
+[[Home|]] | [[Quick start|Quick-start]]
